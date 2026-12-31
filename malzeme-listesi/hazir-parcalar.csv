@@ -1,0 +1,172 @@
+Dosya,Tanım,Makinada adet,Kullanıldığı grup
+1002-M10 Somun,"Altıköşe somun M10, DIN 934",2,05
+1002-M4 Somun,"Altıköşe somun M4, DIN 934",38,"05, 07"
+1002-M5 Somun,"Altıköşe somun M5, DIN 934",37,"05, 07, 08"
+1002-M6 Somun,"Altıköşe somun M6, DIN 934",10,07
+1002-M8 Somun,"Altıköşe somun M8, DIN 934",8,07
+1002-Alçak Baş M8x20,"Alçak Baş cıvata M8x20, DIN 7984, 8.8 (sade temsil)",12,06
+1002-Amortisör M12x1,"Amortisör M12x1, gövde boyu 50, strok 8 (dış ölçü; tip seçilmedi)",2,05
+1002-Kelepçe Kolu M10,"Ayarlanabilir kelepçe kolu M10 iç dişli, kademeli, kol 110 (dış ölçü)",2,04
+1002-Rulman 7003,"Açısal temaslı rulman 7003, Ø17x35x10 (dış ölçü, tek parça)",2,02
+1002-M10 Dişi Bakalit,"Bakalit tutamak M10 dişi, kaset sürgüsünde",1,07
+1002-Basma Yayı Ø12 takılı 12,"Basma yayı dış Ø12, iç Ø8,5, takılı boy 12, 15 N (boru temsili; kütlesi geçersiz, yay seçilmedi)",4,07
+"1002-Basma Yayı 1,8x14,2x208","Basma yayı, tel 1,8, orta çap 14,2, serbest boy 226 (etkin sarım 36), 1 N/mm (boru temsili; kütlesi geçersiz)",2,05
+1002-6002,"Bilyalı rulman 6002, Ø15x32x9",4,07
+1002-688,"Bilyalı rulman 688, Ø8x16x5",4,07
+1002-Yaylı Kilit Pimi Ø5x30,"Bilyeli yaylı kilit pimi Ø5, kavrama 25, halkalı, 304 (dış zarf; uç en çok 6, halka dış çapı en çok 13); itici başı",1,07
+1002-CP96 Ø32 Dişi Arka Mafsal,"CP96 Ø32 dişi arka mafsal (çift kulak), pim Ø10, eksen yüzden 22, iç aralık 26, dış 45 (sade dış ölçü; ölçüler katalogdan doğrulanacak)",1,02
+1002-CP96 Ø32 Orta Mafsal,"CP96 Ø32 orta mafsal; pimler Ø12, eksenden 41 mm uzar (askı kolları 29–41); orijin mafsal ve silindir ekseni (sade dış ölçü, özel boy)",1,07
+1002-CP96SB32-160 Mil,"CP96SB32-160 mili ve pistonu, ucu M10x1,25; orijinler çakışınca mil içeride, ucu 48 çıkık, strok 160 (dış zarf)",1,07
+1002-CP96SB32-60 Mil,"CP96SB32-60 mili ve pistonu, ucu M10x1,25; orijinler çakışınca mil içeride, ucu 48 çıkık, strok 60 (dış zarf)",1,02
+1002-Segman DIN 472-32,"Delik segmanı DIN 472-32 (takılı ölçüde düz halka, kanal Ø33,7)",1,07
+1002-Pul M4,"Düz pul M4, ISO 7089, A2",12,"05, 07"
+1002-Pul M5,"Düz pul M5, ISO 7089, A2",12,05
+1002-kr16,Eksantriksiz takip makarası KR16,2,02
+1002-El Çarkı Ø200,"El çarkı Ø200, delik Ø14 H7, kama 5, göbek Ø32x28, göbekte M6 setskur (dış ölçü)",1,04
+1002-BK-14,"Elastik kaplin GN 2240-30, iki deliği Ø14 (servo mili Ø14, kaldırma vidası Ø14)",1,02
+1002-Pano 600x800x250,Elektrik panosu 600x800x250 (sade dış ölçü); 4 x M10 ile asılır,1,08
+1002-MB4 Pul,"Emniyet pulu MB4, DIN 5406 (diller çizilmedi)",1,04
+"1002-Kaplin Ø8-Ø6,35","Esnek kaplin, delik Ø8 ve Ø6,35, Ø20x30 (sade dış ölçü; tip seçilmedi)",1,07
+1002-M6 Fiberli Somun,"Fiberli somun M6, DIN 985",6,07
+1002-Geniş Pul M6,"Geniş pul M6, Ø18x1,6, DIN 9021, A2",2,07
+1002-Geniş Pul M8,"Geniş pul M8, Ø24x2, DIN 9021, A2",1,02
+1002-Havşa İmbus M12x25,"Havşa imbus cıvata M12x25, ISO 10642, A2-70",1,02
+1002-Havşa İmbus M4x10,"Havşa imbus cıvata M4x10, ISO 10642, A2-70",39,"03, 07"
+1002-Havşa İmbus M5x10,"Havşa imbus cıvata M5x10, ISO 10642, A2-70",39,"03, 06, 08"
+1002-Havşa İmbus M5x16,"Havşa imbus cıvata M5x16, ISO 10642, A2-70",24,"02, 07"
+1002-Havşa İmbus M5x30,"Havşa imbus cıvata M5x30, ISO 10642, 8.8 (sade temsil); kaset sürgü kızağı",4,07
+1002-Havşa İmbus M6x25,"Havşa imbus cıvata M6x25, ISO 10642, 8.8",12,06
+1002-Havşa İmbus M8x20,"Havşa imbus cıvata M8x20, ISO 10642, 8.8 (sade temsil)",1,07
+1002-hgh15ca_01,HGH15CA ray arabası,16,"04, 06"
+"1002-Kelepçe Contası Ø50,5 iç Ø24","Hijyenik kelepçe contası, FKM, gövde 2, iç Ø24; nozul",1,02
+"1002-Kelepçe Contası Ø77,5 iç Ø38","Hijyenik kelepçe contası, FKM, gövde 2, iç Ø38; hazne",1,02
+"1002-Kelepçe Contası Ø77,5 iç Ø50","Hijyenik kelepçe contası, FKM, gövde 2, iç Ø50; dozaj, özel boy",1,02
+"1002-Hijyenik Kelepçe 50,5","Hijyenik kelepçe, flanş Ø50,5; nozul (dış zarf; orijin contanın ortasında, eksen Y)",1,02
+"1002-Hijyenik Kelepçe 77,5","Hijyenik kelepçe, flanş Ø77,5; dozaj silindiri ve hazne (dış zarf; orijin contanın ortasında, eksen Y)",2,02
+1002-CP96SB32-160 Gövde,"ISO 15552 silindir CP96SB32-160 gövdesi (dış zarf; çıkış pimi, yastıklı)",1,07
+1002-CP96SB32-60 Gövde,ISO 15552 silindir CP96SB32-60 gövdesi (dış zarf),1,02
+1002-İmbus M10x16,"İmbus cıvata M10x16, ISO 4762, 8.8 (sade temsil)",3,06
+1002-İmbus M10x30,"İmbus cıvata M10x30, ISO 4762, 8.8 (sade temsil)",2,05
+1002-İmbus M10x35,"İmbus cıvata M10x35, ISO 4762, 8.8 (sade temsil)",20,"Ana montaj, 04"
+1002-İmbus M10x45,"İmbus cıvata M10x45, ISO 4762, 8.8 (sade temsil)",4,02
+1002-İmbus M10x60,"İmbus cıvata M10x60, ISO 4762, 8.8 (sade temsil)",6,Ana montaj
+1002-İmbus M12x30,"İmbus cıvata M12x30, ISO 4762, 8.8 (sade temsil)",4,01
+1002-İmbus M12x35,"İmbus cıvata M12x35, ISO 4762, 8.8 (sade temsil)",14,"Ana montaj, 01"
+1002-İmbus M16x45,"İmbus cıvata M16x45, ISO 4762, 8.8 (sade temsil)",6,Ana montaj
+1002-İmbus M4x10,"İmbus cıvata M4x10, ISO 4762, 8.8 (sade temsil)",4,07
+1002-İmbus M4x12,"İmbus cıvata M4x12, ISO 4762, 8.8 (sade temsil)",63,"02, 05, 06"
+1002-İmbus M4x16,"İmbus cıvata M4x16, ISO 4762, 8.8 (sade temsil)",64,"04, 06, 07"
+1002-İmbus M4x20,"İmbus cıvata M4x20, ISO 4762, 8.8 (sade temsil)",8,05
+1002-İmbus M4x25,"İmbus cıvata M4x25, ISO 4762, 8.8 (sade temsil)",6,06
+1002-İmbus M4x6,"İmbus cıvata M4x6, ISO 4762, A2-70",38,"02, 03, 07"
+1002-İmbus M5x12,"İmbus cıvata M5x12, ISO 4762, 8.8 (sade temsil)",15,"02, 04, 06, 08"
+1002-İmbus M5x14,"İmbus cıvata M5x14, ISO 4762, 8.8 (sade temsil)",24,"02, 06, 07"
+1002-İmbus M5x16,"İmbus cıvata M5x16, ISO 4762, 8.8 (sade temsil)",15,07
+1002-İmbus M5x20,"İmbus cıvata M5x20, ISO 4762, 8.8 (sade temsil)",16,07
+1002-İmbus M5x30,"İmbus cıvata M5x30, ISO 4762, 8.8 (sade temsil)",9,"02, 07, 08"
+1002-İmbus M6x12,"İmbus cıvata M6x12, ISO 4762, 8.8 (sade temsil)",2,07
+1002-İmbus M6x16,"İmbus cıvata M6x16, ISO 4762, 8.8",60,"02, 03, 04, 05, 07, 08"
+1002-İmbus M6x20,"İmbus cıvata M6x20, ISO 4762, 8.8 (sade temsil)",77,"02, 04, 05, 06, 07"
+1002-İmbus M6x25,"İmbus cıvata M6x25, ISO 4762, 8.8 (sade temsil)",6,"Ana montaj, 07"
+1002-İmbus M6x30,"İmbus cıvata M6x30, ISO 4762, 8.8 (sade temsil)",4,04
+1002-İmbus M6x35,"İmbus cıvata M6x35, ISO 4762, 8.8 (sade temsil)",26,"02, 03, 07"
+1002-İmbus M6x40,"İmbus cıvata M6x40, ISO 4762, 8.8 (sade temsil)",8,"04, 05"
+1002-İmbus M8x16,"İmbus cıvata M8x16, ISO 4762, 8.8 (sade temsil)",11,"02, 04, 06, 07"
+1002-İmbus M8x20,"İmbus cıvata M8x20, ISO 4762, 8.8 (sade temsil)",24,"02, 03, 04, 07"
+1002-İmbus M8x25,"İmbus cıvata M8x25, ISO 4762, 8.8 (sade temsil)",36,"Ana montaj, 02, 03, 07"
+1002-İmbus M8x30,"İmbus cıvata M8x30, ISO 4762, 8.8 (sade temsil)",14,"Ana montaj, 02, 04"
+"1002-Somun M10x1,25 İnce","İnce altıköşe somun M10x1,25, SW17x5, kontra (diş çizilmedi)",2,"02, 07"
+1002-Somun M12x1 İnce,"İnce altıköşe somun M12x1, SW17x5 (diş çizilmedi)",4,05
+"1002-Somun M12x1,5 İnce","İnce altıköşe somun M12x1,5, SW19x6 (diş çizilmedi)",2,07
+1002-PMY-16-25,Kalem silindir Ø16 × 25,2,"07, 08"
+1002-İndeksleyici TC220T Flanş,"Kam indeksleyici TC220T dönen flanşı Ø220 (sade dış ölçü, katalogdan). Orijin tabla ekseni, tabla üstü",1,03
+1002-İndeksleyici TC220T Gövde,"Kam indeksleyici TC220T, 10 bölüm, BG71 motor altta: duran gövde ve orta parça (sade dış ölçü, katalogdan). Orijin tabla ekseni, tabla üstü",1,03
+1002-Kama 5x5x16,"Kama 5x5x16, DIN 6885 A",1,07
+1002-Kama 5x5x20,"Kama 5x5x20, DIN 6885 A",2,"02, 04"
+1002-Kama 5x5x9,"Kama 5x5x9, DIN 6885 A",1,07
+1002-KMK4 Somun M20x1,"Kilitleme vidalı somun KMK4, M20x1, Ø32x9 (diş ve kilit vidaları çizilmedi)",1,02
+1002-CD55B40-30M Gövde,"Kompakt silindir CD55B40-30M gövdesi, Ø40 x 30, mıknatıslı (dış ölçü)",2,06
+1002-CD55B40-30M Mil,Kompakt silindir CD55B40-30M mili ve pistonu; orijinler çakışınca mil içeride (dış ölçü),2,06
+1002-CD55B40-45M Gövde,"Kompakt silindir CD55B40-45M gövdesi, Ø40 x 45, mıknatıslı (dış ölçü)",1,06
+1002-CD55B40-45M Mil,Kompakt silindir CD55B40-45M mili ve pistonu; orijinler çakışınca mil içeride (dış ölçü),1,06
+1002-CD55B63-35M Gövde,"Kompakt silindir CD55B63-35M gövdesi, Ø63 x 35, mıknatıslı (dış ölçü)",3,06
+1002-CD55B63-35M Mil,Kompakt silindir CD55B63-35M mili ve pistonu; orijinler çakışınca mil içeride (dış ölçü),3,06
+1002-CQ2B20-10D Gövde,"Kompakt silindir CQ2B20-10D gövdesi, mıknatıssız, 36x36x29,5 (sade dış ölçü; ölçüler katalogdan doğrulanacak)",1,02
+1002-CQ2B20-10D Mil,"Kompakt silindir CQ2B20-10D mili ve pistonu; orijinler çakışınca mil içeride, 4,5 çıkık (ölçüler katalogdan doğrulanacak)",1,02
+1002-OB14,"Konum göstergesi (numaratör), Ø14 delikli",1,04
+1002-M6 Kör Somun,"Kör somun M6, DIN 1587, SW10x12, 304 (diş çizilmedi)",1,07
+1002-MGPM16-150Z Gövde,"Kılavuzlu silindir MGPM16-150Z gövdesi, 64x30x183 (SMC kataloğundan, dış ölçü)",1,07
+1002-MGPM16-80Z Gövde,"Kılavuzlu silindir MGPM16-80Z gövdesi, 64x30x133 (dış ölçü; eldeki uzun/kısa stroklu modelden uyarlandı)",1,07
+1002-MGPM20-20Z Gövde,"Kılavuzlu silindir MGPM20-20Z gövdesi, 83x36x57 (dış ölçü; eldeki uzun/kısa stroklu modelden uyarlandı)",1,07
+1002-MGPM25-40Z Gövde,"Kılavuzlu silindir MGPM25-40Z gövdesi, 93x42x77,5 (dış ölçü; 50 stroklu modelden)",1,05
+1002-MGPM12-20Z,Kılavuzlu silindir Ø12 × 20,1,07
+1002-Lastik Uçlu Dayama M8x30,"Lastik uçlu dayama vidası M8x30, uç Ø12x6 (sade dış ölçü; orijin lastiğin değen yüzü, eksen Y)",2,07
+1002-HGH15 Ray 220,"Lineer ray HGR15, boy 220, uçtan 20, delik aralığı 60 (sade kesit)",6,06
+1002-HGH15 Ray 520,"Lineer ray HGR15, boy 520, uçtan 20, delik aralığı 60 (sade kesit)",2,04
+1002-Mafsal Pimi Ø10x50,"Mafsal pimi Ø10x50, iki ucu segmanlı",1,02
+"1002-Mafsal Pulu Ø12,2x22x4","Mafsal pulu Ø12,2/Ø22x4; orta mafsalın omzu ile askı kolu arasında",2,07
+1002-Makina Ayağı M16x57-Ø80,"Makina ayağı M16, taban Ø80, lastikli; eldeki M16-Ø80 ayağın çubuğu 57 boya kesilir (sade temsil)",6,01
+1002-MGPM16-150Z Hareketli,"MGPM16-150Z plakası, kılavuz milleri ve piston mili; orijinler çakışınca mil içeride (dış ölçü)",1,07
+1002-MGPM16-80Z Hareketli,"MGPM16-80Z plakası, kılavuz milleri ve piston mili; orijinler çakışınca mil içeride (dış ölçü)",1,07
+1002-MGPM20-20Z Hareketli,"MGPM20-20Z plakası, kılavuz milleri ve piston mili; orijinler çakışınca mil içeride (dış ölçü)",1,07
+1002-MGPM25-40Z Hareketli,"MGPM25-40Z plakası, kılavuz milleri ve pistonu; orijinler çakışınca mil içeride (dış ölçü)",1,05
+"1002-Çatal M10x1,25","Mil ucu çatalı M10x1,25, pim Ø10, ağız 10, DIN 71752 benzeri; orijin pim ekseni (sade dış ölçü)",2,"02, 07"
+"1002-O-ring Ø46,1x4 (takılı)","O-ring 40x4 (sipariş ölçüsü), NBR 80 ShA; model takılı hâlde: iç Ø46,1 kesit Ø4",10,03
+1002-Omuzlu Cıvata Ø8x22 M6,"Omuzlu cıvata Ø8 f9, omuz boyu 22, M6 diş 11, ISO 7379 (sade temsil). Orijin baş altında",4,07
+1002-Mil Menteşe Ø12x60-01,"Paslanmaz mil menteşe Ø12x60, birinci yarı",12,08
+1002-Mil Menteşe Ø12x60-02,"Paslanmaz mil menteşe Ø12x60, ikinci yarı",12,08
+1002-Piston Keçesi Ø50,"Piston keçesi, PTFE halka ve FKM O-ring 3,53; silindir Ø50, kanal Ø39x4,2 (tek parça, dış ölçü)",2,02
+1002-PTFE Kaplı Burç Ø10x12x25,"PTFE kaplı düz burç, iç Ø10, dış Ø12, boy 25; yuva Ø12 H7",1,02
+1002-PTFE Kaplı Burç Ø12x14x12,"PTFE kaplı düz burç, iç Ø12, dış Ø14, boy 12; yuva Ø14 H7",2,07
+1002-PTFE Kaplı Burç Ø40x44x30,"PTFE kaplı düz burç, iç Ø40, dış Ø44, boy 30",2,02
+1002-PTFE Kaplı Burç Ø8x10x10,"PTFE kaplı düz burç, iç Ø8, dış Ø10, boy 10; yuva Ø10 H7",6,07
+1002-Flanşlı Burç Ø10x12x12,"PTFE kaplı flanşlı burç, iç Ø10, dış Ø12, flanş Ø18x1, boy 12; yuva Ø12 H7",4,"05, 08"
+1002-32004,Rulman 32004,4,"02, 04"
+1002-KM4 Somun,"Rulman somunu KM4, M20x1, DIN 981 (diş çizilmedi)",1,04
+1002-Saplama M10x25,"Saplama M10x25, boydan boya diş, 304 (diş çizilmedi); sürgü tutamağı, içten kaynaklı",1,07
+1002-Saplama M10x70,"Saplama M10x70, boydan boya diş, 8.8 (diş çizilmedi)",2,04
+1002-Saplama M4x14,"Saplama M4x14, boydan boya diş, 304, uçları pahlı (diş çizilmedi); meme",6,05
+1002-Saplama M4x26,"Saplama M4x26, boydan boya diş, 304, uçları pahlı (diş çizilmedi); soğutma halkası",6,05
+1002-Saplama M5x256,"Saplama M5x256, boydan boya diş, 304, uçları pahlı (diş çizilmedi)",6,05
+1002-Saplama M6x12,"Saplama M6x12, boydan boya diş, 304 (diş çizilmedi); çıkış pimi ucu",1,07
+1002-Servo V7E-L06A-R4030-2,"Servo motor V7E-L06A-R4030-2, 400 W, frenli (dış ölçü, STEP dosyasından okundu; soketin eksen boyunca yeri tahmin)",1,02
+1002-Servo V7E-M08A-R7530-1,"Servo motor V7E-M08A-R7530-1, 750 W, frensiz (dış ölçü, STEP dosyasından okundu; kablo soketi çizilmedi)",1,02
+1002-Setskur M10x1x45,"Setskur M10x1x45, ISO 4026 (diş çizilmedi)",6,06
+1002-Setskur M6x6,"Setskur M6x6, ISO 4026 (diş çizilmedi); el çarkında kamanın üstüne basar",1,04
+1002-Setskur M8x12,"Setskur M8x12, konik uçlu, ISO 4027 (diş ve koni çizilmedi)",3,03
+1002-Setskur M8x35,"Setskur M8x35, ISO 4026 (diş çizilmedi)",2,07
+"1002-Burun Somunu M16x1,5","Silindir burun somunu M16x1,5, SW24x8 (diş çizilmedi)",2,"07, 08"
+1002-CP96SB32-60C,Silindir Ø32 × 60,1,07
+1002-Silindirik Pim Ø12x40,"Silindirik pim Ø12 m6 x 40, ISO 8734",2,Ana montaj
+1002-Silindirik Pim Ø4x12,"Silindirik pim Ø4 m6 x 12, ISO 8734",3,"02, 05"
+1002-Silindirik Pim Ø4x14,"Silindirik pim Ø4 m6 x 14, ISO 8734",11,"02, 05, 07, 08"
+1002-Silindirik Pim Ø5x12,"Silindirik pim Ø5 m6 x 12, ISO 8734",6,06
+1002-Silindirik Pim Ø5x16,"Silindirik pim Ø5 m6 x 16, ISO 8734",12,06
+1002-Silindirik Pim Ø5x20,"Silindirik pim Ø5 m6 x 20, ISO 8734",16,"02, 06, 07"
+1002-Silindirik Pim Ø6x16,"Silindirik pim Ø6 m6 x 16, ISO 8734",1,07
+1002-Silindirik Pim Ø6x20,"Silindirik pim Ø6 m6 x 20, ISO 8734",41,03
+1002-Silindirik Pim Ø6x24,"Silindirik pim Ø6 m6 x 24, ISO 8734",2,04
+1002-Silindirik Pim Ø6x30,"Silindirik pim Ø6 m6 x 30, ISO 8734",4,"Ana montaj, 03"
+1002-Silindirik Pim Ø6x32,"Silindirik pim Ø6 m6 x 32, ISO 8734",1,03
+1002-Silindirik Pim Ø8x16,"Silindirik pim Ø8 m6 x 16, ISO 8734",2,02
+1002-Silindirik Pim Ø8x24,"Silindirik pim Ø8 m6 x 24, ISO 8734",13,"Ana montaj, 02, 06"
+1002-Silindirik Pim Ø8x32,"Silindirik pim Ø8 m6 x 32, ISO 8734",8,"Ana montaj, 01, 04"
+1002-Nema 23 Stepper Motor,"Step motor Nema 23, tüp döndürme",1,07
+1002-Isıtıcı Leister LHS 21S,"Sıcak hava ısıtıcısı Leister LHS 21S SYSTEM, 230 V 2 kW, sipariş no 139.910, 0,55 kg (üreticinin 2016 tarihli STP modeli)",2,05
+1002-Sıyırıcı Keçe Ø40x50x7,"Sıyırıcı keçe, mil Ø40, yuva Ø50, 7 kalın (dış ölçü)",1,02
+1002-Kasnak 5M-24-25 Ø16,"Triger kasnağı HTD 5M, 24 diş, 25 kayış, flanşlı Ø44x28, delik Ø16 H7, kama 5; dozaj vidası ucu (diş çizilmedi)",1,02
+1002-Kasnak 5M-24-25 Ø19,"Triger kasnağı HTD 5M, 24 diş, 25 kayış, flanşlı Ø44x28, delik Ø19 H7, kama 6; servo mili (diş çizilmedi)",1,02
+1002-Kayış 300-5M-25,"Triger kayışı HTD 5M, boy 300, en 25; takılı hâlde, iki 24 diş kasnak, eksen arası 90 (diş çizilmedi)",1,02
+1002-Tırtıllı Vida M6x16,"Tırtıllı başlı vida M6x16, DIN 464 (sade temsil)",6,07
+1002-Tırtıllı Somun M5,"Tırtıllı somun M5, DIN 467, Ø20x5, 304 (tırtıl ve diş çizilmedi)",2,07
+1002-Hiwin 2525 Somun,Vidalı mil somunu Hiwin 25x25,1,02
+1002-Hiwin 3210 Somun,Vidalı mil somunu Hiwin 32x10,1,02
+1002-Kilitli İnce Somun M17x1,"Yanaktan kilit vidalı ince somun M17x1, Ø28x7 (diş ve kilit vidaları çizilmedi)",1,02
+1002-Yaprak Menteşe 50,"Yaprak menteşe 304, boy 50, sac 2, pim Ø4 (kapalı hâli; sade temsil, ölçü tedarikçiyle doğrulanır)",2,08
+1002-Yaylı Bilyeli Pim GN 615-M4-KN,"Yaylı bilyeli pim GN 615-M4-KN, bilye takılı hâlde 0,5 dışarıda",11,"02, 03"
+1002-Çark Pulu Ø22x3,"Çark pulu Ø22x3, delik Ø5,3; el çarkını vida ucunda tutar",2,"02, 04"
+1002-Çatal Pimi Ø10x26,"Çatal pimi Ø10x26, segmanlı",2,"02, 07"
+"1002-Çekme Yayı 1,2x10,7 takılı 50,2","Çekme yayı 304, tel 1,2, dış Ø10,7, serbest 40, 18 sarım; takılı 50,2 (bırakmada 64,8); boru temsili, kütlesi geçersiz",1,07
+"1002-Çekme Yayı 1,5x12 takılı 86","Çekme yayı 304, tel 1,5, dış Ø12, 30 sarım, serbest 63; ret kapağında rette 86 (38 N), sağlamda 102 (59 N); boru temsili, kütlesi geçersiz",1,08
+"1002-Çekmeli Kilit Pimi M12x1,5 Gövde","Çekmeli kilit pimi M12x1,5x20, pim Ø6, çekili konumda kalan tip; gövde (diş çizilmedi, baş [tahmin])",1,07
+"1002-Çekmeli Kilit Pimi M12x1,5 Pim","Çekmeli kilit piminin pimi Ø6 ve topuzu; çıkıntı 8, çekilince +8 kayar (topuz [tahmin])",1,07
